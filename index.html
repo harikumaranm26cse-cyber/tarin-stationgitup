@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RailConnect | Train Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-icon">🚆</span> RailConnect</a>
+    <nav><a href="#search">Find Trains</a><a href="#results">Train Details</a><a href="#about">About</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">YOUR JOURNEY STARTS HERE</p>
+        <h1>Find your next<br><span>train journey.</span></h1>
+        <p class="hero-copy">Explore train routes, timings, journey duration and sample fare information in one simple place.</p>
+        <a class="hero-button" href="#search">Search Trains <span>→</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="sun"></div><div class="track"></div><div class="train-illustration">🚆</div>
+        <div class="cloud cloud-one"></div><div class="cloud cloud-two"></div>
+      </div>
+    </section>
+
+    <section class="search-panel" id="search">
+      <div class="section-heading">
+        <div><p class="eyebrow">PLAN YOUR TRIP</p><h2>Search trains</h2></div>
+        <span class="demo-tag">DEMO PROJECT</span>
+      </div>
+      <form id="searchForm">
+        <label>From
+          <select id="from" required>
+            <option value="">Select starting station</option>
+            <option>Chennai</option><option>Coimbatore</option><option>Bengaluru</option>
+            <option>Madurai</option><option>Salem</option><option>Tiruchirappalli</option>
+            <option>New Delhi</option><option>Mumbai</option>
+          </select>
+        </label>
+        <button type="button" class="swap-button" id="swapBtn" title="Swap stations">⇄</button>
+        <label>To
+          <select id="to" required>
+            <option value="">Select destination station</option>
+            <option>Chennai</option><option>Coimbatore</option><option>Bengaluru</option>
+            <option>Madurai</option><option>Salem</option><option>Tiruchirappalli</option>
+            <option>New Delhi</option><option>Mumbai</option>
+          </select>
+        </label>
+        <label>Journey date
+          <input type="date" id="journeyDate" required>
+        </label>
+        <button class="search-button" type="submit">Search Trains <span>→</span></button>
+      </form>
+      <p class="hint">Choose any two stations to view matching sample train services.</p>
+    </section>
+
+    <section class="results-section" id="results">
+      <div class="results-heading">
+        <div><p class="eyebrow">AVAILABLE ROUTES</p><h2 id="resultsTitle">Popular train services</h2></div>
+        <span id="resultCount" class="result-count">6 sample trains</span>
+      </div>
+      <div id="trainList" class="train-grid"></div>
+      <div id="emptyState" class="empty-state hidden">
+        <div>🚉</div><h3>No sample trains found</h3>
+        <p>Try another station pair. This demo includes a limited set of routes.</p>
+      </div>
+    </section>
+
+    <section class="notice">
+      <span class="notice-icon">ℹ️</span>
+      <div><strong>Student project notice</strong><p>Train names, timings, fares and availability shown here are sample demonstration data. This website is not connected to Indian Railways or IRCTC and cannot book tickets or show live running status.</p></div>
+    </section>
+
+    <section class="about" id="about">
+      <div><p class="eyebrow">ABOUT THIS PROJECT</p><h2>A simple way to explore<br>train information.</h2></div>
+      <p>RailConnect is a beginner-friendly front-end website built using HTML, CSS and JavaScript. Search for a route and view example train details in a clean, responsive layout.</p>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span>🚆</span> RailConnect</a><p>College mini project · Built with HTML, CSS & JavaScript</p><p>© 2026 RailConnect Demo</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
